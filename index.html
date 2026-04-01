@@ -1,75 +1,75 @@
 <!DOCTYPE html>
-<html>
+<html lang="en">
 <head>
-<title>Microsoft Security Training</title>
-
+<meta charset="UTF-8">
+<title>Microsoft Security Training Portal</title>
 <style>
-body{
+body {
     font-family: Arial, sans-serif;
-    background:#f3f3f3;
-    margin:0;
+    background: #f3f3f3;
+    margin: 0;
 }
 
-.header{
-    background:#0078D4;
-    color:white;
-    padding:15px;
-    font-size:20px;
+.header {
+    background: #0078D4;
+    color: white;
+    padding: 15px;
+    font-size: 22px;
+    text-align: center;
+    font-weight: bold;
 }
 
-.container{
-    display:flex;
-    justify-content:center;
-    gap:20px;
-    padding:30px;
+.container {
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+    padding: 30px;
 }
 
-.card{
-    background:white;
-    padding:20px;
-    box-shadow:0 2px 6px rgba(0,0,0,0.2);
-    border-radius:6px;
+.card {
+    background: white;
+    padding: 20px;
+    box-shadow: 0 2px 6px rgba(0,0,0,0.2);
+    border-radius: 6px;
 }
 
-.video{
-    width:560px;
+.video {
+    width: 560px;
 }
 
-.gif{
-    width:400px;
-    text-align:center;
+.gif {
+    width: 400px;
+    text-align: center;
+}
+
+.loading {
+    font-size: 16px;
+    color: #333;
+    text-align: center;
+    margin-bottom: 15px;
 }
 </style>
-
 </head>
-
 <body>
 
-<div class="header">
-Microsoft Password Security Training
-</div>
+<div class="header">Microsoft Security Awareness Training Portal</div>
+
+<div class="loading">Initializing Training Portal...</div>
 
 <div class="container">
 
-<div class="card video">
-<h3>Training Video</h3>
+  <div class="card video">
+    <h3>Training Video</h3>
+    <video width="560" height="315" controls autoplay>
+      <source src="Ricky.mp4" type="video/mp4">
+      Your browser does not support the video tag.
+    </video>
+  </div>
 
-<iframe width="560" height="315"
-src=""Ricky.mp4
-title="Security Training Video"
-frameborder="0"
-allow="autoplay; encrypted-media"
-allowfullscreen>
-</iframe>
-
-</div>
-
-<div class="card gif">
-<h3>Training Visual Example</h3>
-
-<img src="Hold.gif" width="350">
-
-</div>
+  <div class="card gif">
+    <h3>Training Visual Example</h3>
+    <img src="Hold.gif" width="350">
+  </div>
 
 </div>
 
